@@ -1,0 +1,10 @@
+[project]
+name = "pythonproject2"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "pyvisa",
+    "numpy",
+    "pandas",
+    "matplotlib",
+]
